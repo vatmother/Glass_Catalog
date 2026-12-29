@@ -1,0 +1,31 @@
+# メーカーの硝材データ（再配布の可否が未確認。未公開の硝材を登録することもあるため、公開しない）
+/data/
+*.db
+*.db-*
+*.xlsx
+*.xlsm
+*.xls
+*.agf
+*.AGF
+*.zip
+*.csv
+
+# 書き出したグラフ
+*.png
+*.svg
+*.pdf
+
+# このPCだけのもの
+*.lnk
+*.log
+
+# 一時ファイル
+__pycache__/
+.pytest_cache/
+*.pyc
+*.tmp
+
+# OS・同期ソフト
+desktop.ini
+Thumbs.db
+.dropbox*
